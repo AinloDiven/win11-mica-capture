@@ -1,0 +1,4 @@
+output/
+mica-output/
+*.exe
+*.png
